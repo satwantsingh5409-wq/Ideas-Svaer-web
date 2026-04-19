@@ -1,0 +1,314 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Poppins, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: beige;
+  border: none;
+}
+
+.container {
+  background-color: #5e17eb;
+  width: 90%;
+  max-width: 700px;
+  height: 900px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  border-radius: 25px;
+  position: relative;
+  box-shadow: 2px -2px 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+
+#profile{
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 25px;
+  left: 40px;
+  border-radius: 50%;
+  background-color: whitesmoke;
+}
+
+.deco-lines {
+  width: 170px;
+  display: block;
+  height: 4px;
+  background-color: whitesmoke;
+}
+
+#top-right {
+  width: 185px;
+  position: absolute;
+  top: 62px;
+  left: 78.3%;
+  transform: rotate(45deg);
+  border-radius: 10px;
+  clip-path: inset(10% 0% 0% 0%);
+}
+
+.heading {
+  color: whitesmoke;
+  text-shadow: -2px 2px 30px rgba(255, 255, 255, 0.2);
+  position: absolute;
+  top: 25px;
+}
+
+.main-heading {
+  font-weight: 800;
+  font-size: 50px;
+}
+
+
+
+.main {
+  width: 700px;
+  height: auto;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  position: absolute;
+  top: 30%;
+  gap: 30px;
+  border-radius: 10px;
+}
+
+.idea-input {
+  width: 500px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+#write-ideas {
+  width: 500px;
+  height: 70px;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  text-align: center;
+  font-family: Poppins;
+  color: black;
+  font-size: 30px;
+  font-weight: bold;
+  box-shadow: -1px 1px 20px rgba(0, 0, 0, 0.2);
+}
+
+#write-ideas:focus {
+  outline: none;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: whitesmoke;
+}
+
+
+.save-btn {
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+#save-idea {
+  height: 60px;
+  width: 400px;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  color: grey;
+  font-weight: 900;
+  font-size: 27px;
+  box-shadow: -1px 1px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+#save-idea:hover {
+  cursor: pointer;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: whitesmoke;
+  box-shadow: none;
+  transform: scale(1.03);
+}
+
+.pbtn{
+  width: 300px;
+  height: 60px;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  box-shadow: -1px 1px 20px rgba(0, 0, 0, 0.2);
+  color: grey;
+  font-size: 27px;
+  font-weight: 900;
+  position: absolute;
+  bottom: 30%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.pbtn:hover{
+  cursor: pointer;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: whitesmoke;
+  transform: scale(1.03);
+}
+
+#bottom-left{
+  width: 230px;
+  position: absolute; 
+  top: 90.9%;
+  left: -5%;
+  transform: rotate(45deg);
+  border-radius: 10px;
+}
+
+.deco-semi-circle{
+ width: 400px;
+  height: 400px;
+  position: absolute;
+  bottom: -280px;   /* Adjust to fit your layout visually */
+  right: -281px;
+  border: 70px solid whitesmoke;  /* Thickness of ring */
+  border-radius: 50%;
+  background: transparent;
+  clip-path: inset(0% 50% 50% 0%); /* keeps only the bottom-right quarter visible */
+}
+
+
+
+@media (max-width: 448px){
+
+
+  body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container{
+    margin-top: 10px;
+    margin-bottom: 10px;
+     width: 90%;
+  }  
+
+  #top-right {
+  width: 152px;
+  position: absolute;
+  top: 51px;
+  left: 275px;
+  transform: rotate(45deg);
+  border-radius: 60px;
+  clip-path: inset(10% 0% 0% 0%);
+}
+
+  #profile{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 30px;
+    left: 20px;
+  }
+
+  .main{
+    gap: 5px;
+  }
+
+  .main-heading{
+    font-size: 35px;
+  }
+
+  #sep0 {
+  width: 200px;
+  height: 2px;
+  border: none;
+  border-radius: 20px;
+  background-color: whitesmoke;
+  position: absolute;
+  top: 70px;
+}
+
+.idea-input {
+  width: 40%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+#write-ideas {
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  text-align: center;
+  font-family: Poppins;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: -1px 1px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.save-btn {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+#save-idea {
+  height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  color: grey;
+  font-weight: 900;
+  font-size: 20px;
+  box-shadow: -1px 1px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+
+
+#page{
+  width: 200px;
+  height: 40px;
+}
+
+#bottom-left{
+  width: 151px;
+  position: absolute; 
+  top: 94%;
+  left: -6%;
+  transform: rotate(45deg);
+  border-radius: 70px;
+}
+
+.deco-semi-circle{
+ width: 150px;
+  height: 150px;
+  position: absolute;
+  bottom: -155.5px;   /* Adjust to fit your layout visually */
+  right: -155.5px;
+  border: 80px solid whitesmoke;  /* Thickness of ring */
+  border-radius: 50%;
+  background: transparent;
+  clip-path: inset(0% 50% 50% 0%); /* keeps only the bottom-right quarter visible */
+}
+
+}
